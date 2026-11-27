@@ -41,8 +41,8 @@ Questa skill dispone di una biblioteca normativa locale. **Consulta sempre i fil
 
 Da consultare quando serve verificare requisiti formali di un attestato o dettagli di un percorso formativo:
 
-- **`ASR_221_2011_punto7_ATTESTATI.txt`** — elementi minimi obbligatori dell'attestato sotto il regime precedente (attestati fino al 23/05/2026)
-- **`ASR_59_2025_punto6_ATTESTAZIONI.txt`** — elementi minimi sotto il nuovo Accordo (attestati dal 24/05/2025)
+- **`ASR_221_2011_punto7_ATTESTATI.txt`** — elementi minimi obbligatori dell'attestato sotto il regime precedente (corsi avviati entro il 19/05/2026)
+- **`ASR_59_2025_punto6_ATTESTAZIONI.txt`** — elementi minimi sotto il nuovo Accordo (attestati dal 19/05/2025)
 - **`DI_06_03_2013_REQUISITI_FORMATORI.txt`** — qualificazione docenti SSL (6 criteri + aggiornamento triennale)
 - **`DM_02_09_2021_ANTINCENDIO.txt`** — regime antincendio vigente (Livelli 1/2/3, docenti, aggiornamento 5 anni)
 - **`DM_10_03_1998_ANTINCENDIO_ABROGATO.txt`** — regime antincendio storico (per attestati pre-04/10/2022)
@@ -186,7 +186,7 @@ Regole generali:
 - Per il **DL-RSPP art.34**: il percorso è DL base (16h) + Modulo Comune (8h) = 24h. Il Modulo Tecnico-Integrativo si applica solo ad agricoltura (16h), pesca (12h), costruzioni (16h), chimico-petrolchimico (16h). Per tutti gli altri settori NON è richiesto.
 - Per il **Preposto**: accede al modulo integrativo (12h) solo dopo aver completato la formazione da lavoratore (gen + spec). Aggiornamento biennale di 6h.
 - Per i **carrellisti / PLE / carroponte**: sono corsi abilitativi ex art.73 d.lgs.81/08. Leggi i dettagli in `references/percorsi-formativi.md`.
-- **Scadenza transitoria**: entro il **24/05/2027** (24 mesi dall'entrata in vigore dell'Accordo) le aziende devono adeguarsi ai nuovi percorsi.
+- **Scadenza transitoria**: entro il **19/05/2027** (24 mesi dall'entrata in vigore dell'Accordo) le aziende devono adeguarsi ai nuovi percorsi.
 
 #### Passo A3: Generare l'Executive Summary DOCX
 
@@ -236,16 +236,16 @@ Valuta:
 
 **b) Congruenza alla normativa attuale (ASR 17/04/2025 e D.Lgs. 81/08 in vigore)**
 
-Consulta `references/ASR_59_2025_punto6_ATTESTAZIONI.txt` per i nuovi elementi minimi (da applicare ai corsi dal 24/05/2025 in poi) e `references/percorsi-formativi.md` per le nuove durate/cadenze.
+Consulta `references/ASR_59_2025_punto6_ATTESTAZIONI.txt` per i nuovi elementi minimi (da applicare ai corsi dal 19/05/2025 in poi) e `references/percorsi-formativi.md` per le nuove durate/cadenze.
 
 Valuta:
 - L'attestato è ancora valido o scaduto? (Calcola dalla data + periodicità di aggiornamento — vedi `references/percorsi-formativi.md` sezione "Cronoprogramma sintetico aggiornamenti")
-- Serve un adeguamento al nuovo ASR entro il **24/05/2027**?
+- Serve un adeguamento al nuovo ASR entro il **19/05/2027**?
 - Sono necessari moduli aggiuntivi (es. modulo integrativo preposto, modulo comune DL-RSPP)?
 
 Assegna a ogni attestato un semaforo:
 - **VERDE** 🟢 — conforme e non in scadenza
-- **GIALLO** 🟡 — in scadenza entro 12 mesi, criticità formale minore, o necessita di adeguamento ASR entro il 24/05/2027
+- **GIALLO** 🟡 — in scadenza entro 12 mesi, criticità formale minore, o necessita di adeguamento ASR entro il 19/05/2027
 - **ROSSO** 🔴 — scaduto, non conforme sostanzialmente, o figura mancante (formazione da integrare)
 
 **Fallback ricerca web:** se emerge un dubbio su una norma non coperta dai file in `references/` (es. interpello MLPS recente, circolare specifica di settore), effettua una ricerca web mirata e segnala con trasparenza che il dato proviene da fonte esterna.

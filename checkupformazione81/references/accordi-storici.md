@@ -7,9 +7,9 @@ si applicava alla data di emissione e quale si applica oggi.
 
 | Periodo di emissione | Norma applicabile (formazione) | File di riferimento |
 |---|---|---|
-| fino al 23/05/2025 | Accordi 2011/2012/2016 (lavoratori, DL-RSPP, attrezzature, RSPP/ASPP) | `accordi/ASR_221_2011_lavoratori_RAW.txt`, `accordi/ASR_223_2011_DL_RSPP_RAW.txt`, `accordi/ASR_53_2012_attrezzature_RAW.txt`, `accordi/ASR_128_2016_RSPP_ASPP_RAW.pdf` |
-| periodo transitorio 24/05/2025 – 23/05/2026 | corsi ammessi sia nel vecchio formato sia nel nuovo ASR | entrambi |
-| dal 24/05/2025 (a regime) | **ASR 17/04/2025** (Rep. Atti 59/CSR) | `accordi/ASR_59_2025_nuovo_accordo_RAW.txt` |
+| fino al 18/05/2025 | Accordi 2011/2012/2016 (lavoratori, DL-RSPP, attrezzature, RSPP/ASPP) | `accordi/ASR_221_2011_lavoratori_RAW.txt`, `accordi/ASR_223_2011_DL_RSPP_RAW.txt`, `accordi/ASR_53_2012_attrezzature_RAW.txt`, `accordi/ASR_128_2016_RSPP_ASPP_RAW.pdf` |
+| periodo transitorio 19/05/2025 – 19/05/2026 | corsi avviati sia nel vecchio formato sia nel nuovo ASR | entrambi |
+| dal 19/05/2025 (a regime) | **ASR 17/04/2025** (Rep. Atti 59/CSR) | `accordi/ASR_59_2025_nuovo_accordo_RAW.txt` |
 
 ## Norme per materia
 
@@ -25,10 +25,13 @@ si applicava alla data di emissione e quale si applica oggi.
 - **HACCP/alimentaristi** → `REG_CE_852_2004_HACCP.txt` + normativa regionale
 
 ## Date chiave ASR 17/04/2025
-- **24/05/2025**: entrata in vigore.
-- **24/05/2026**: fine periodo transitorio (corsi in vecchio formato).
-- **24/05/2027**: termine per la prima formazione obbligatoria dei datori di lavoro già in carica.
+Entrata in vigore al 19/05/2025, pubblicazione sul sito del Ministero (art. 32 L. 69/2009,
+FAQ interregionali 27/03/2026 n. 11), e non al 24/05/2025 della G.U. n. 119: si usa la data
+anteriore (decisione del 06/09/2026, `formazione-81-utils-src/reference/asr-2025-parte-vii.md`).
+- **19/05/2025**: entrata in vigore.
+- **19/05/2026**: fine periodo transitorio (corsi in vecchio formato avviati entro questa data).
+- **19/05/2027**: termine per la prima formazione obbligatoria dei datori di lavoro già in carica.
 
 ## Elementi minimi dell'attestato
 - Attestati fino al regime precedente → `ASR_221_2011_punto7_ATTESTATI.txt`
-- Attestati dal 24/05/2025 → `ASR_59_2025_punto6_ATTESTAZIONI.txt`
+- Attestati dal 19/05/2025 → `ASR_59_2025_punto6_ATTESTAZIONI.txt`

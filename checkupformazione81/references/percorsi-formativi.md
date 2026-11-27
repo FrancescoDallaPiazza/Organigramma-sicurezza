@@ -41,10 +41,10 @@ piano figura per figura con le durate "oggi". Non serve il quadro storico.
 
 | Figura | Formazione | Tipo e durata | Aggiornamento | Esoneri / crediti | Note |
 |---|---|---|---|---|---|
-| **Datore di lavoro** (con RSPP esterno/interno) | Sì (novità 2025) | Corso DL **16h**; +6h modulo cantieri se ATECO edile | **6h / 5 anni** | Esonerato chi ha il corso Dirigente; credito totale a chi ha già corso DL 16h o DL-RSPP pregresso (FAQ n.7) | Prima attivazione entro **24/05/2027**. Presenza/VCS/e-learning |
+| **Datore di lavoro** (con RSPP esterno/interno) | Sì (novità 2025) | Corso DL **16h**; +6h modulo cantieri se ATECO edile | **6h / 5 anni** | Esonerato chi ha il corso Dirigente; credito totale a chi ha già corso DL 16h o DL-RSPP pregresso (FAQ n.7) | Prima attivazione entro **19/05/2027**. Presenza/VCS/e-learning |
 | **Datore di lavoro-RSPP** (art. 34) | Sì | Corso DL 16h + Modulo Comune 8h = **24h** + integrativo settore (Agri 16h/Pesca 12h/Costruz. 16h/Chimico 16h) | **8h / 5 anni** dal modulo comune | Moduli pregressi a credito; integrativi solo se stesso ATECO sull'attestato (FAQ n.63) | Modulo comune solo presenza/VCS |
 | **Dirigente** | Sì | **12h** (ex 16h) | **6h / 5 anni** | Esonera dal corso DL | Presenza/VCS/e-learning |
-| **Preposto** | Sì | **12h** (ex 8h) | **6h / 2 anni** | Prerequisito: formazione lavoratore | Solo presenza/VCS. Transitorio: ante 24/05/2023 → entro 24/05/2026 |
+| **Preposto** | Sì | **12h** (ex 8h) | **6h / 2 anni** | Prerequisito: formazione lavoratore | Solo presenza/VCS. Transitorio: ante 19/05/2023 → entro 19/05/2026 |
 | **Lavoratori** | Sì | Generale 4h + Specifica 4/8/12h (Basso/Medio/Alto) | **6h / 5 anni** | Generale = credito permanente | Prima dell'avvio attività |
 | **RLS** | Sì | **32h** (12h rischi specifici) | **annuale** 4h (15-50) / 8h (>50) | — | <15 lav. rimesso al CCNL |
 | **RSPP** | Sì | Mod. A 28h + Mod. B 48h (+SP) + Mod. C 24h | **40h / 5 anni** dal Mod. B | Esonero Mod. A/B per titoli (art. 32 c.5) | Struttura confermata dal 2016 |
@@ -82,8 +82,8 @@ norma, cosa è cambiato oggi.
 ## 3. TRANSIZIONE E CREDITI (vecchio → nuovo)
 
 **Date chiave ASR 2025:**
-- 24/05/2025 entrata in vigore; 24/05/2026 fine periodo transitorio (corsi vecchio formato);
-  24/05/2027 termine prima formazione obbligatoria dei datori di lavoro già in carica.
+- 19/05/2025 entrata in vigore (sito del Ministero, art. 32 L. 69/2009; non il 24/05 della G.U.);
+  19/05/2026 fine periodo transitorio (corsi vecchio formato); 19/05/2027 termine prima formazione obbligatoria dei datori di lavoro già in carica.
 
 **Regole di credito (per la ditta storica):**
 - **Formazione generale lavoratori (4h)** e **modulo preposto pregresso**: crediti permanenti
@@ -93,8 +93,8 @@ norma, cosa è cambiato oggi.
   l'aggiornamento (FAQ Commissione Salute n.7). Per il DL-RSPP i moduli integrativi sono a credito
   solo se l'attestato riporta lo **stesso settore ATECO** (FAQ n.63).
 - **Preposto 8h pre-2025**: il corso resta valido; va però portato a regime con l'aggiornamento
-  **biennale** di 6h (transitorio: se l'ultimo corso/aggiornamento è ante 24/05/2023 → aggiornarsi
-  entro 24/05/2026).
+  **biennale** di 6h (transitorio: se l'ultimo corso/aggiornamento è ante 19/05/2023 → aggiornarsi
+  entro 19/05/2026).
 - **RSPP/ASPP**: crediti A/B/C mantenuti; il credito abilitante non decade entro 10 anni anche con
   aggiornamento tardivo (ma la funzione non è esercitabile finché non lo si completa).
 - **Antincendio pre-04/10/2022 (DM 1998)**: l'attestato resta valido ma scatta l'obbligo di
@@ -140,5 +140,5 @@ Aggiornamento: **quinquennale, min 4h** (di cui ≥3h pratica) per tutte.
 ## 6. Riferimenti per l'analisi degli attestati
 - Quale norma si applica a un attestato emesso in data X → `accordi-storici.md`
 - Elementi minimi attestato: fino al regime precedente → `ASR_221_2011_punto7_ATTESTATI.txt`;
-  dal 24/05/2025 → `ASR_59_2025_punto6_ATTESTAZIONI.txt`
+  dal 19/05/2025 → `ASR_59_2025_punto6_ATTESTAZIONI.txt`
 - Requisiti del docente/formatore → `DI_06_03_2013_REQUISITI_FORMATORI.txt`
