@@ -35,12 +35,12 @@ Catalogo a livello di **corso**. Ogni corso "Completo/iniziale" e il suo "Aggior
 | % min pres | presenza minima (90) | informativo |
 | N° max part | max partecipanti (30; pratici con rapporto istruttore, es. 1:6) | informativo |
 | Cons Mod Conv | (significato non rilevante per ora — escluso) | — |
-| Scadenza ASR 25 (col. O) | termine transitorio **solo dove ASR lo prescrive** (il resto resta vuoto, non è un buco): **24/05/2026** (carroponte, ambienti confinati) · **24/05/2027** (Datore di lavoro già in carica; modulo Cantieri dei Dirigenti). La col. C dice *se* il regime ASR si applica; la col. O *quando* scade | flag "scadenza transitoria" (vedi §5) |
+| Scadenza ASR 25 (col. O) | termine transitorio **solo dove ASR lo prescrive** (il resto resta vuoto, non è un buco): **19/05/2026** (carroponte, ambienti confinati) · **19/05/2027** (Datore di lavoro già in carica; modulo Cantieri dei Dirigenti). La col. C dice *se* il regime ASR si applica; la col. O *quando* scade | flag "scadenza transitoria" (vedi §5) |
 | Formazione pregressa/esoneri | crediti/esoneri (testo libero, a volte vincolato all'ATECO sull'attestato) | base degli esoneri (vedi §6) |
 
 Pulizia già applicata al file (catalogo uniformato, 24/06/2026):
 - **periodicità** uniformata in **anni** numerici (BLSD ex-"24 mesi" → `2`); il motore la converte in mesi all'import (anni × 12);
-- **Scadenza ASR 25** ripulita a sole **date** (la riga Dirigenti, ex testo "24/05/2027 (per modulo Cantieri)", è ora data + qualificatore Cantieri già presente in *Moduli Aggiuntivi*);
+- **Scadenza ASR 25** ripulita a sole **date** (la riga Dirigenti, ex testo "19/05/2027 (per modulo Cantieri)", è ora data + qualificatore Cantieri già presente in *Moduli Aggiuntivi*);
 - **Figura** riempita ovunque mancasse (BLSD → `Addetto BLSD`); restano senza figura solo le righe-sezione;
 - **header** aggiunto sulla col. D (`Corso`); newline rimossi da *Durata*/*N° max part*; freeze a `A2`.
 
@@ -101,7 +101,7 @@ Stato base dall'evidenza + periodicità del catalogo:
 Due **segnali aggiuntivi**, indipendenti dallo stato base:
 
 - **Propedeutico mancante** — solo nei casi previsti da §6 (non scatta se la persona è esonerata dall'iniziale). Il prerequisito è soddisfatto se il corso propedeutico è **realmente svolto OPPURE coperto da credito** (es. generale lavoratori 4h = credito permanente → soddisfa per sempre la propedeuticità del preposto).
-- **Scadenza transitoria ASR 25** — promemoria sul termine di messa a regime (24/05/2026 standard; 24/05/2027 Cantieri / prima formazione DL già in carica).
+- **Scadenza transitoria ASR 25** — promemoria sul termine di messa a regime (19/05/2026 standard; 19/05/2027 Cantieri / prima formazione DL già in carica).
 
 ---
 
@@ -109,7 +109,7 @@ Due **segnali aggiuntivi**, indipendenti dallo stato base:
 
 Gli esoneri/crediti sono di **prima classe**. Si dividono in **due famiglie**, da tenere distinte nel motore (oggi sono mischiate nel testo libero della colonna *Formazione pregressa/esoneri* del catalogo):
 
-- **Famiglia 1 — pregresso normativo.** Un corso del vecchio Accordo credita il corrispondente corso ASR. È testo del catalogo (`record.esonero`), già reso come fonti nell'helper. Esempi: Lavoratori 2011→Lav; Dirigenti 2011→Dirigente (non Cantieri); Preposto 2011→Preposto (se >2 anni → agg. ≤24/05/2026); attrezzature Acc. 22/02/2012→attrezzature; DL ASR-conforme ≤24/05/2025→DL; DDL-RSPP basso 16h→Comune; DDL-RSPP medio 32h/alto 48h **stesso ATECO**→integrativo.
+- **Famiglia 1 — pregresso normativo.** Un corso del vecchio Accordo credita il corrispondente corso ASR. È testo del catalogo (`record.esonero`), già reso come fonti nell'helper. Esempi: Lavoratori 2011→Lav; Dirigenti 2011→Dirigente (non Cantieri); Preposto 2011→Preposto (se >2 anni → agg. ≤19/05/2026); attrezzature Acc. 22/02/2012→attrezzature; DL ASR-conforme ≤19/05/2025→DL; DDL-RSPP basso 16h→Comune; DDL-RSPP medio 32h/alto 48h **stesso ATECO**→integrativo.
 - **Famiglia 2 — credito tra ruoli (Allegato III ASR 17/04/2025).** Possedere il ruolo X credita verso il ruolo Y. È la matrice di §6.1, **ora codificata** (prima solo poche derivazioni verso DL).
 
 > **Gerarchia di visualizzazione (v2.15).** Sulle figure coperte dalla matrice (Datore, Dirigente, Preposto, RLS, Lavoratore-Generale/Specifica) la casella *"Possibili fonti di esonero"* mostra **solo i crediti di ruolo (Famiglia 2)**; il pregresso normativo (Famiglia 1) **non** è più elencato lì — il corso pregresso conforme si registra inserendo la **data** del corso (la persona è formata). **Famiglia 1 resta** invece per le figure **fuori matrice** (abilitazioni attrezzature → credito Acc. 22/02/2012) e per i **moduli DL-RSPP** (DDL-RSPP basso→Comune, medio/alto stesso ATECO→integrativo), che non hanno equivalente nella matrice ruolo-ruolo.
@@ -162,11 +162,11 @@ Crediti **parziali** verso RSPP/ASPP/CSP-CSE/moduli DL-RSPP partendo da moduli A
 
 Combina Famiglia 2 (matrice, ruolo nella stessa azienda) + Famiglia 1 *(F1)*. `(*)` = T\*, soggetto a D3.
 
-- **Datore di lavoro 16h** → RSPP · ASPP · CSP/CSE · DL-RSPP · Dirigente(*) · *(F1)* DL ASR-conforme ≤24/05/2025 · Dirigenti 2011
+- **Datore di lavoro 16h** → RSPP · ASPP · CSP/CSE · DL-RSPP · Dirigente(*) · *(F1)* DL ASR-conforme ≤19/05/2025 · Dirigenti 2011
 - **DL-RSPP — Comune 8h** → *(F1)* DDL-RSPP basso 16h · *(P)* RSPP A+B+C
 - **DL-RSPP — integrativo settore** → *(F1)* DDL-RSPP medio/alto **stesso ATECO** · *(P)* CSP/CSE→integr. 3, RSPP→integrativi
 - **Dirigente 12h** → RSPP · ASPP · CSP/CSE · DL-RSPP · DL · RLS(*) · *(F1)* Dirigenti 2011 (**non** Cantieri)
-- **Preposto 12h** → **RLS (pieno)** · RSPP/ASPP/CSP-CSE/DL-RSPP/DL/Dirigente (*) · *(F1)* Preposto 2011 (se >2 anni → agg. ≤24/05/2026)
+- **Preposto 12h** → **RLS (pieno)** · RSPP/ASPP/CSP-CSE/DL-RSPP/DL/Dirigente (*) · *(F1)* Preposto 2011 (se >2 anni → agg. ≤19/05/2026)
 - **Lavoratore — Generale 4h** → RSPP · ASPP · CSP/CSE · DL-RSPP · DL · RLS · Dirigente · *(F1)* Lavoratori 2011
 - **Lavoratore — Specifica B/M/A** → RSPP/ASPP/CSP-CSE/DL-RSPP/DL/Dirigente (*) · *(F1)* Lavoratori 2011 — *(RLS e Preposto = frequenza)*
 - **RLS 32h** → **solo** RSPP · ASPP · CSP/CSE *(aggiornamento RLS: esonero distinto se Dirigente/Preposto/Lavoratore — riguarda l'agg., non l'iniziale; resta nota a sé)*
@@ -232,9 +232,9 @@ Dove il catalogo lascia una scelta, l'app la risolve dall'anagrafica (sempre for
 
 ## 8. Date chiave ASR 17/04/2025
 
-- **24/05/2025** — entrata in vigore.
-- **24/05/2026** — fine periodo transitorio (corsi vecchio formato); termine per portare a regime es. il preposto biennale se ultimo corso/aggiornamento ante 24/05/2023.
-- **24/05/2027** — prima formazione obbligatoria dei datori di lavoro già in carica; modulo Cantieri.
+- **19/05/2025** — entrata in vigore.
+- **19/05/2026** — fine periodo transitorio (corsi vecchio formato); termine per portare a regime es. il preposto biennale se ultimo corso/aggiornamento ante 19/05/2023.
+- **19/05/2027** — prima formazione obbligatoria dei datori di lavoro già in carica; modulo Cantieri.
 
 ---
 
