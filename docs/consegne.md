@@ -11,6 +11,9 @@
   progetto, `data/ASR26-TabellaCorsi.xlsx`) `81b10c0`. Fonte: decisione del 06/09/2026 in
   `formazione-81-utils-src/reference/asr-2025-parte-vii.md`.
 - L'app, aperta in locale senza catalogo salvato, mostra solo date al 19/05 (calcolo e pagina «Catalogo corsi & regole»).
+- Le copie dei due estratti in `formazione-81-utils-src/reference/assorbite-organigramma/` portate al
+  19/05 e il conflitto n. 2 del README segnato come corretto: `d1456b9`. La migrazione 0043 che cita è
+  di AppFormazione ed esiste.
 
 **A metà** — niente.
 
@@ -22,13 +25,11 @@ data al 19/05», «correggi anche l'app organigramma».
 - Chi ha già importato il catalogo nell'app lo tiene nel browser con le date del 24: le nuove compaiono
   dopo aver reimportato `ASR26-TabellaCorsi.xlsx`.
 
-**Prossimo passo** — in `formazione-81-utils-src/reference/assorbite-organigramma/README.md`, il
-conflitto n. 2 dice ancora che `accordi-storici.md` e `percorsi-formativi.md` datano al 24/05: ora sono
-corretti (`c19e4d2`), va scritto lì come per il conflitto n. 1. Il file `ASR_221_2011_punto7_ATTESTATI.txt`
-che lo stesso conflitto cita è corretto qui; la sua copia in formazione-81-utils-src va controllata.
+**Prossimo passo** — nessuno su questo tema: le date al 24/05 non restano in nessun file, tranne
+quelle citate apposta nelle note e il file originale.
 
 **Per riprendere**
 ```
 cd C:/Users/Francesco/Documents/GitHub/Organigramma-sicurezza && git pull
-cd C:/Users/Francesco/Documents/GitHub/formazione-81-utils-src && git pull && grep -n "24/05" reference/assorbite-organigramma/*.txt reference/assorbite-organigramma/README.md
+cd C:/Users/Francesco/Documents/GitHub/formazione-81-utils-src && git pull
 ```
